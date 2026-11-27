@@ -1,0 +1,99 @@
+{
+ "doctype": "DocType",
+ "name": "Beatplan Sync Log",
+ "module": "Beatplan for ERPNext",
+ "custom": 0,
+ "autoname": "hash",
+ "engine": "InnoDB",
+ "title_field": "title",
+ "in_create": 1,
+ "field_order": [
+  "step",
+  "state",
+  "title",
+  "column_break_1",
+  "created_count",
+  "updated_count",
+  "skipped_count",
+  "details_section",
+  "message"
+ ],
+ "fields": [
+  {
+   "fieldname": "step",
+   "fieldtype": "Select",
+   "label": "Step",
+   "options": "Customers\nItems\nOrders\nCollections\nInvoices\nConnection",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Select",
+   "label": "State",
+   "options": "OK\nWarning\nError",
+   "default": "OK",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "created_count",
+   "fieldtype": "Int",
+   "label": "Created",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "updated_count",
+   "fieldtype": "Int",
+   "label": "Updated",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "skipped_count",
+   "fieldtype": "Int",
+   "label": "Skipped",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "message",
+   "fieldtype": "Long Text",
+   "label": "Message"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "export": 1
+  },
+  {
+   "role": "Sales Manager",
+   "read": 1,
+   "report": 1
+  }
+ ],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "creation": "2026-11-27 00:00:00",
+ "modified": "2026-11-27 00:00:00",
+ "modified_by": "Administrator",
+ "owner": "Administrator"
+}
